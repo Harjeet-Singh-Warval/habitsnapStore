@@ -1,0 +1,180 @@
+
+
+Brand and visual system (aligned to your app)
+
+ • Theme: Modern dark theme
+ • Primary color: Indigo 600 (#6366F1), with hover Indigo 700 (#4F46E5)
+ • Secondary: Emerald 500 (#10B981)
+ • Accent: Amber 500 (#F59E0B)
+ • Background: Slate 900 (#0F172A)
+ • Surface: Slate 800 (#1E293B)
+ • Text: Primary (#F1F5F9), Secondary (#94A3B8)
+ • Typography: Inter (weights 400/500/700)
+ • Rounded corners: 12–16px for cards/buttons; 24px for hero elements
+ • Glow/gradient detail: Soft indigo gradient accents and subtle card shadows
+
+Information architecture (pages/sections)
+
+ 1 Home (Landing)
+
+ • Hero: App name, one-liner value prop, CTA buttons: “Download on Google Play” + “Join Waitlist for iOS” (or App
+   Store if ready)
+ • Social proof: Ratings, featured logos, or testimonials (optional)
+ • Highlights: 3–6 quick features with icons
+
+ 2 Features
+
+ • Streak Protection & Repair (Rewarded Ad flow): Explain how streak repair saves progress and is fairly gated
+ • Habit Snap (with App Open flow): Quick capture UI, countdowns, reminders
+ • Smart Analytics: Progress charts, insights
+ • Friends & Challenges: Social accountability, streak shares
+ • Rewards & Gamification: Badges, levels, celebrations
+ • Privacy: Transparent data policy (link to Privacy)
+
+ 3 Screenshots/Gallery
+
+ • Showcase UI: Modern dark cards, streak graphs, habit calendar, friend feed
+ • Use a structured grid with device frames
+
+ 4 How It Works
+
+ • Step 1: Start a habit (pick template)
+ • Step 2: Snap your habit
+ • Step 3: Keep your streak
+ • Step 4: Repair missed days with rewarded ad (optional and transparent)
+ • Step 5: Celebrate wins and share with friends
+
+ 5 Download
+
+ • Google Play badge (link)
+ • Direct APK for internal testing (if needed)
+ • Optional iOS CTA: “Notify me” form
+
+ 6 FAQ
+
+ • Do I need an account?
+ • Are ads intrusive?
+ • What is a Rewarded Ad/Streak Repair?
+ • How do notifications work?
+ • How are my photos used?
+
+ 7 Privacy & Terms
+
+ • Link to your PRIVACY_POLICY.md and TERMS_OF_SERVICE.md content (or dedicated pages)
+
+ 8 Support
+
+ • Contact form or email
+ • Link to Help/Support screen topics from the app if you have them
+
+Sample copy (edit as you like)
+
+ • Hero title: Build habits, keep streaks, and stay motivated
+ • Subtitle: HabitSnap makes consistency simple with quick “habit snaps,” smart analytics, and optional streak
+   repair if life gets in the way.
+ • Primary CTAs: Get it on Google Play, Explore features
+ • Feature bullets:
+    • Habit Snap: Capture your habit with a quick snap and stay accountable daily.
+    • Streak Protection: Missed a day? Use rewarded ads to repair streaks fairly and transparently.
+    • Smart Analytics: Visualize progress with easy charts, heat maps, and streak trends.
+    • Social Motivation: Share streaks, challenge friends, and celebrate wins.
+    • Privacy-First: You control your data and visibility preferences.
+
+Design system for the web (CSS/Tailwind mapping)
+
+ • Tailwind suggested palette (tailwind.config.js theme.extend.colors):
+    • primary: #6366F1
+    • primaryDark: #4F46E5
+    • secondary: #10B981
+    • accent: #F59E0B
+    • background: #0F172A
+    • surface: #1E293B
+    • textPrimary: #F1F5F9
+    • textSecondary: #94A3B8
+ • Example utility classes:
+    • Body: bg-[#0F172A] text-[#F1F5F9]
+    • Card: bg-[#1E293B] rounded-xl shadow-lg/indigo subtle hover elevation
+    • Button primary: bg-[#6366F1] hover:bg-[#4F46E5] text-white rounded-lg px-6 py-3
+    • Secondary: bg-[#10B981] hover:bg-[#059669]
+    • Accent outline: ring-1 ring-[#F59E0B]
+
+Hero section (example HTML skeleton)
+
+
+Feature card example
+
+
+Content guide for feature pages
+
+ • Streak Repair (Rewarded Ad)
+    • Explain benefit: protects motivation while respecting fairness
+    • UX flow: Attempt → Offer rewarded ad → On completion, restore streak → Limitations to prevent abuse (if any)
+    • Transparency: Users always opt-in; no forced ads
+ • App Open ad behavior
+    • Shown sparingly when launching the app to support the free experience
+ • Bottom Banner
+    • Kept unobtrusive; respects content space
+ • Analytics
+    • Streak trends, habit completion rate, heatmap, badges/levels
+ • Social/Challenges
+    • Invite friends, share streak cards, community accountability
+ • Privacy
+    • Link to policies; mention how images and data are handled
+
+Assets to prepare
+
+ • App icon: assets/images/icon.png (export multiple sizes: favicon, web app icon, social previews)
+ • Screenshots: from key app screens (dark mode)
+ • Logo lockup: wordmark + icon
+ • Download badges: official Google Play badge
+ • OG images: og:image (1200 x 630), Twitter Card image
+
+SEO/metadata
+
+ • Title: HabitSnap — Build habits, keep streaks
+ • Description: Quick habit snaps, smart analytics, and fair streak repair to keep you consistent.
+ • Keywords: habit tracker, streaks, productivity, daily routines
+ • Open Graph:
+    • og:title, og:description, og:image, og:site_name
+ • Twitter Card: summary_large_image
+
+Performance and implementation
+
+ • Recommended stack: Next.js + Tailwind CSS
+ • Optimize images with next/image
+ • Preload Inter font (Google Fonts or self-host)
+ • Add a lightweight animation library (optional) for subtle fades/gradients
+
+Accessibility
+
+ • Sufficient contrast (your palette is good for dark mode)
+ • Keyboard navigable CTAs
+ • Alt text for images
+ • ARIA labels for buttons/menus
+
+Trust and legal
+
+ • Privacy Policy and Terms links in footer (use your PRIVACY_POLICY.md and TERMS_OF_SERVICE.md content)
+ • Ad disclosure: “App includes optional rewarded ads and limited app open ads.”
+ • Contact email or form
+
+Download and deep links
+
+ • Primary: Google Play link
+ • Secondary: Direct APK (if used for testers)
+ • Optional deep links: yourapp:// paths for Install > Launch flows (configure only if needed)
+
+Optional: lead capture/waitlist
+
+ • Simple form for emails (“Get updates / Join iOS waitlist”)
+ • ReCAPTCHA or hCaptcha if expecting spam
+
+Project checklist
+
+ • Copywriting: finalize hero, feature descriptions, FAQ
+ • Visuals: export hero mock, screenshots, badges
+ • Build: Next.js scaffold, Tailwind config with your colors
+ • Integrations: Google Analytics/GA4, privacy banner (if needed in your region)
+ • QA: mobile responsiveness (iPhone/Android), lighthouse score, SEO tags
+ • Deploy: Vercel or Netlify; custom domain
+

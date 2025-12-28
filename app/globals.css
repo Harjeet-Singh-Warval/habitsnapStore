@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: 99 102 241; /* Tailwind indigo-500 as RGB */
+}
+
+html, body {
+  height: 100%;
+}
